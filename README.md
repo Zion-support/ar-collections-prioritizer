@@ -1,5 +1,13 @@
 # AR Collections Prioritizer
 
+## Published time calculator
+
+Time a check for payment or dispute before following up on one invoice. The example uses an editable time reduction of 12%. Measure real results in a pilot. The capabilities described under the project concept below are outside the scope of this calculator.
+
+[English](https://ziontechgroup.com/ar-collections-prioritizer/) · [Português](https://ziontechgroup.com/zion-app-network/lab/pt/ar-collections-prioritizer.html) · [Español](https://ziontechgroup.com/zion-app-network/lab/es/ar-collections-prioritizer.html) · [Français](https://ziontechgroup.com/zion-app-network/lab/fr/ar-collections-prioritizer.html) · [Deutsch](https://ziontechgroup.com/zion-app-network/lab/de/ar-collections-prioritizer.html) · [Directory](https://ziontechgroup.com/zion-app-network/projects-en.html#p-ar-collections-prioritizer)
+
+## Project concept
+
 **AR Collections Prioritizer** prioritizes accounts-receivable collections with AI risk scoring and next-best-action outreach. Part of the [Zion App Network](https://github.com/Zion-support/zion-app-network) by [Zion Tech Group](https://ziontechgroup.com/).
 
 - 🌐 Live page: https://ziontechgroup.com/ar-collections-prioritizer/
@@ -8,7 +16,7 @@
 - 🧰 All tools: https://ziontechgroup.com/tools/
 - 🕸️ Network hub: https://github.com/Zion-support/zion-app-network
 
-## What it does
+### Intended use
 Scoring inputs: aging, payment history, dispute signals, engagement, credit exposure.
 
 Key capabilities:
